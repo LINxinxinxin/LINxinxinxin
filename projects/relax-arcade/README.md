@@ -1,33 +1,41 @@
-# 🎮 轻松一刻大厅 · Relax Arcade
+# 轻松一刻大厅 · Relax Arcade
 
-> 休息五分钟？那就先来一局。  
-> Got five minutes? Make it one round.
+**[进大厅 / Enter the arcade](https://bytedance.feishuapp.com/app/app_17ap2nnrx10)**　·　[直接打地鼠 / Whack-a-Mole](https://bytedance.feishuapp.com/app/app_17ap2nnrx10/whack)　·　[回林歆的主页 / Back to Linxin](../../README.md)
 
-这是 Linxin 的一个 Vibe Coding 作品：把打地鼠、贪吃蛇、俄罗斯方块等小游戏，和棋牌室、摸鱼书屋、联机房间放进同一个游戏大厅。支持键盘和触屏。这个归档想留下的不只是应用，也是一段发布后有人点进来玩、认真留言提建议的经历。
+手边只有半分钟，就开一局打地鼠。想坐久一点，棋牌室有五子棋和黑白棋；不想争输赢，摸鱼书屋里还有短篇可以翻。用键盘或者触屏都行。
 
-An AI-assisted side project by Linxin: a browser arcade with quick classics like Whack-a-Mole, Snake, and Tetris, plus a board-game room, a reading corner, and multiplayer rooms. It supports keyboard and touch. This archive is here to remember both the build and the people who showed up to play and leave feedback.
+Half a minute to spare? Play Whack-a-Mole. For a slower break, try Gomoku or Reversi, or head to the reading room for a short story. Keyboard and touch both work.
 
-## 🕹️ 在线试玩 / Play online
+## 那时的大厅 / From the original run
 
-**[打开游戏大厅 / Open the arcade](https://bytedance.feishuapp.com/app/app_17ap2nnrx10)**
+![大厅原貌与玩家留言，姓名、头像已遮盖 / Original lobby and comments, with names and avatars removed](./arcade-community.png)
 
-2026-12-15 核验：大厅能打开，打地鼠能开始一局。排行榜等部分在线功能可能需要登录。  
-Checked on 2026-12-15: the lobby loads and a round of Whack-a-Mole starts. Some online features, such as leaderboards, may require sign-in.
+有人留言「围棋AI太弱了呀」，也有人问「作者大大，你这个是怎么发布的？」。当时我回的是：「和豆包多聊聊」。这几句就留在这儿，比我自己写一段项目介绍有意思。
 
-## 📸 发布时的回忆 / A snapshot from its run
+One player had notes on the Go AI. Another wanted to know how I’d published the game. My reply at the time: “Talk to Doubao a bit more.” That little exchange belongs here as much as the game does.
 
-飞书飞行社的历史截图里，作品卡片显示 **207.3k 浏览**，讨论区显示 **449 条讨论**。这是当时的页面读数，不是独立玩家数，也不是实时统计。数字之外，更想记下的是：有人玩完围棋来吐槽 AI，也有人追问这个大厅是怎么发布的。
+![轻松一刻大厅历史作品卡：207.3k 浏览，449 条讨论 / Historical project card: 207.3k views and 449 discussions](./arcade-snapshot.png)
 
-The historical community screenshots show **207.3k views** and **449 discussions**. Those are visible snapshot counts, not unique players or live metrics. The part worth remembering: people didn't just click through; they tried the games and asked how the arcade was built and published.
+截图那会儿，作品卡上是 **20.73 万次浏览、449 条讨论**。前一个数记的是页面被看过多少次，不是有多少位玩家。两张图都保留了原始数字，公开版只裁掉无关内容、遮住姓名和头像。
 
-## 📦 双端离线版 v5 / Offline v5 for Windows & Android
+The card read **207.3k views and 449 discussions** when the screenshot was taken. Views aren’t unique players. The figures are untouched; names and avatars are hidden.
 
-原始双端 ZIP 包含 Windows 压缩包、Android APK 和使用说明。按包内说明，离线版不需要账号，数据留在本机，不会跨设备同步。Windows 版解压后从应用文件夹启动；Android 版对应 APK。这里仅核对了包内结构和说明，未执行安装测试。
+## 把大厅带走 / Offline edition · v5
 
-The original two-platform ZIP contains a Windows archive, an Android APK, and a usage guide. According to the included guide, the offline version requires no account and stores data on the device without syncing across devices. The archive structure and guide were checked; the binaries were not installed or tested here.
+网页版和离线版略有不同。网页可以登录参加排行榜；按随包说明，离线版不用账号，进度存在本机。换设备不会同步，清掉应用数据也会丢掉进度。**当前可直接玩网页版；离线包还没有公开下载。**
 
-**归档状态 / Archive status:** 截图与原始双端包尚未附到仓库。 / The screenshots and original two-platform ZIP have not yet been attached to this repository.
+The web version has an optional leaderboard sign-in. Offline v5 keeps saves on your device without an account. Saves don’t sync or survive clearing app data. **The browser game is live; the offline download isn’t published yet.**
 
-- 原包 / Original archive: `轻松一刻大厅-离线版-v5-双端.zip`
+| 包里有什么 / In the bundle | 怎么用 / How to open it |
+| --- | --- |
+| Windows ZIP | 完整解压，再打开文件夹里的「轻松一刻大厅.exe」。 / Extract the whole folder, then launch the app. |
+| Android APK | 从双端 ZIP 中取出 APK，传到 Android 手机上安装。 / Extract the APK and install it on your Android device. |
+| 使用说明.txt | 原版说明，保存了 v5 修过的问题和两端的启动方式。 / Original release notes and setup instructions. |
+
+<details><summary>原包指纹 / Verify the original archive</summary>
+
+- 文件名 / Filename: `轻松一刻大厅-离线版-v5-双端.zip`
 - 大小 / Size: 355,011,888 bytes
 - SHA-256: `6d45a6585835e9dc3f5b47c15d4f7073727e1641752a40d567616afbe2c84652`
+
+</details>
