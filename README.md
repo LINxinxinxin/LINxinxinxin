@@ -1,25 +1,27 @@
-![林歆的试玩间 · Linxin’s Workshop](./assets/workshop-sign.svg)
+# 嗨，我是林歆 👋
 
-**[▶ 进入试玩间 / Visit the Workshop ↗](https://linxinxinxin.github.io/)**
+我挺喜欢一个念头刚冒出来的时候。比如，一个新模型刚发布，我第一反应是：找点什么给它试试？于是跟 AI 聊两句，动手做个能点开的版本，看看它和我脑子里那东西差多远。
 
-这里放我做过的东西。想上手就直接试；好奇是怎么做的，每个作品都有自己的手记。
+最近在补 Python。和 AI 一起写东西很快，但碰上改了三遍还是不对的地方，我也想弄懂：到底是哪一行在跟我唱反调？能把这事搞明白，有时比把功能做完还开心。
 
-This is where I keep the things I’ve made. Try one out, or open its notes to see how it came together.
+<details>
+<summary>Hi, I’m Linxin · Read in English</summary>
 
-## 轻松一刻大厅 · Relax Arcade
+When a new AI model comes out, my first thought is: what could I give it to try? I usually talk an idea through with AI, make something I can click on, and see how close it is to what I had in mind.
 
-有半分钟？先来一局打地鼠。普通地鼠敲一下，戴安全帽的得补一下。想换个口味，大厅里还有五关植物塔防、棋牌室和摸鱼书屋。要约朋友，就去网页版建个联机房，把六位口令发给对方。
+I’m learning Python, too. Building with AI gets me moving fast, but when a fix still doesn’t work on the third try, I want to know which line is giving me trouble. Sometimes figuring that out is more fun than finishing the feature.
 
-Got half a minute? Start with whack-a-mole: one hit for regular moles, two for hard hats. The lobby also has five tower-defense levels, a board-and-card room, and a reading nook. To play with a friend, create an online room and send them the six-digit code.
+</details>
 
-[![轻松一刻大厅的三张游戏卡：打地鼠、幸运老虎机和植物大战僵尸。 / Three game cards from Relax Arcade.](./projects/relax-arcade/relax-arcade-cover.jpg)](https://bytedance.feishuapp.com/app/app_17ap2nnrx10)
+---
 
-**[▶ 玩 30 秒 / Play a 30-second round](https://bytedance.feishuapp.com/app/app_17ap2nnrx10/whack)** · [逛大厅 / Browse the arcade](https://bytedance.feishuapp.com/app/app_17ap2nnrx10)
+## 作品墙 · Project wall
 
-### 怎么做的 · Build notes
+做完一件就挂一件。路过看看也行。
 
-本来只是做着玩。我一边和 AI 聊玩法，一边做一版、试一版，再用秒搭的数据库把这个小合集做成能开房和朋友同玩的应用。后来来玩的人多了，我就把那时的版本打包留了下来。
+| |
+| :--- |
+| [<img src="./projects/relax-arcade/relax-arcade-cover.jpg" width="340" alt="轻松一刻大厅 · Relax Arcade">](https://linxinxinxin.github.io/#arcade) |
+| [轻松一刻大厅 · Relax Arcade ↗](https://linxinxinxin.github.io/#arcade) |
 
-It started as a bit of fun. I tried ideas with AI, built and tested them one at a time, and used Miaoda’s database to turn the collection into an app where friends could play together. As more people dropped by, I archived the build to keep a piece of that experience.
-
-[翻制作手记 / Read the build notes](./projects/relax-arcade/README.md) · [下载离线版 v5 / Windows + Android](https://github.com/LINxinxinxin/LINxinxinxin/releases/download/relax-arcade-v5/relax-arcade-v5-windows-android.zip)
+[逛逛试玩间 · Visit the Workshop ↗](https://linxinxinxin.github.io/)
