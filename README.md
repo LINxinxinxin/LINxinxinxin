@@ -1,19 +1,19 @@
-# 嗨，我是林歆。Hey, I’m Linxin 👋
+# 林歆的试玩间 · Linxin’s Workshop
 
-新模型一出来，我最想知道的不是它排第几，是它能不能把我脑子里那个小游戏做出来。我喜欢这么折腾 AI。最近在学 Vibe Coding 里最费功夫的那一段：我电脑上跑通了，换个人、换台设备，还能不能玩？
+![试玩间门牌：暖白底，右边有一枚橙色播放键。 / A warm paper sign with an orange play button.](./assets/workshop-sign.svg)
 
-When a new model drops, I usually have a game in mind for it. The fun part is getting the first version running. The part I’m learning is getting it onto someone else’s screen. Away from mine, I’m usually playing a game or getting some exercise.
+我是林歆。新模型一出，我就想给它派个活。跑通第一版很上头；现在更想把后半程学明白：**离开我的电脑，它还能不能用？** 不在电脑前的时候，就去运动，或者换个身份当玩家。
 
-## 🎮 轻松一刻大厅 · Relax Arcade
+I’m Linxin. When a new AI model drops, I give it something to build. The first prototype is the easy part to get excited about. What I’m learning now is how to make it work on someone else’s device. Away from the keyboard, I like getting some exercise and playing games.
 
-有条留言我很喜欢：「围棋AI太弱了呀」。比起一句“做得不错”，这句更有意思——有人不光点进来了，还真跟它下了一盘。
+## 轻松一刻大厅 · Relax Arcade
 
-如果你也有半分钟，先试试打地鼠。普通地鼠可以敲，戴安全帽的得敲两下。
+有半分钟？直接来一局打地鼠。普通地鼠敲一下就行，戴安全帽的得补一下。
 
-**[来一局打地鼠 / Play a 30-second round](https://bytedance.feishuapp.com/app/app_17ap2nnrx10/whack)**　·　[逛逛大厅 / Browse the arcade](https://bytedance.feishuapp.com/app/app_17ap2nnrx10)　·　[项目相册 / The scrapbook](./projects/relax-arcade/README.md)
+Got half a minute? Try whack-a-mole. If it’s wearing a hard hat, hit it twice.
 
-想留一份在自己的设备上？[下载 Windows + Android 离线版 v5 / Get the offline bundle](https://github.com/LINxinxinxin/LINxinxinxin/releases/download/relax-arcade-v5/relax-arcade-v5-windows-android.zip)（339 MB）。
+**[▶ 玩 30 秒 / Play a 30-second round](https://bytedance.feishuapp.com/app/app_17ap2nnrx10/whack)**
 
-[![轻松一刻大厅历史画面：左侧是游戏入口，右侧是隐去身份的玩家留言。Relax Arcade and its original comment thread, with names removed.](./projects/relax-arcade/arcade-community.png)](./projects/relax-arcade/README.md)
+[![轻松一刻大厅的三张游戏卡：打地鼠、幸运老虎机和植物大战僵尸。 / Three game cards from Relax Arcade.](./projects/relax-arcade/relax-arcade-cover.jpg)](https://bytedance.feishuapp.com/app/app_17ap2nnrx10)
 
-My favorite review? “The Go AI is too weak.” Fair enough. Someone sat down, played it, and had an opinion. That’s the bit I wanted to keep.
+[逛大厅 / Browse the arcade](https://bytedance.feishuapp.com/app/app_17ap2nnrx10) · [翻项目手记 / Project notes](./projects/relax-arcade/README.md) · [下载离线版 v5 / Windows + Android](https://github.com/LINxinxinxin/LINxinxinxin/releases/download/relax-arcade-v5/relax-arcade-v5-windows-android.zip)

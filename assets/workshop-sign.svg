@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="248" viewBox="0 0 1000 248" role="img" aria-labelledby="title desc">
+  <title id="title">林歆的试玩间 · Linxin’s Workshop</title>
+  <desc id="desc">A warm paper workshop sign with an orange play button and fine circuit traces.</desc>
+  <rect x="1" y="1" width="998" height="246" rx="24" fill="#FAF5EA" stroke="#E1D6C6" stroke-width="2"/>
+  <g fill="none" stroke="#D9CCB9" stroke-width="1.4">
+    <path d="M680 31h30l24 24h218M745 76h217M785 169l-32 32h-65M823 185l-32 32h-50M900 184l23 23h30"/>
+    <circle cx="684" cy="201" r="4"/><circle cx="958" cy="207" r="4"/><circle cx="966" cy="76" r="4"/>
+    <circle cx="850" cy="125" r="75" stroke-dasharray="2 7"/><circle cx="850" cy="125" r="59"/>
+  </g>
+  <rect x="812" y="87" width="76" height="76" rx="24" fill="#F3B574"/>
+  <path d="M841 108a2 2 0 0 0-3 2v30a2 2 0 0 0 3 2l25-15a2.3 2.3 0 0 0 0-4z" fill="#422A1D"/>
+  <text x="47" y="49" fill="#885026" font-family="ui-monospace,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="3">LINXIN / OPEN WORKBENCH</text>
+  <text x="44" y="124" fill="#2B241E" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','WenQuanYi Micro Hei',sans-serif" font-size="58" font-weight="700" letter-spacing="2">林歆的试玩间</text>
+  <text x="47" y="170" fill="#51453B" font-family="Georgia,'Times New Roman',serif" font-size="32">Linxin’s Workshop</text>
+  <path d="M48 202h105" stroke="#A75D2C" stroke-width="3" stroke-linecap="round"/>
+</svg>
