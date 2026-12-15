@@ -1,6 +1,6 @@
 # 轻松一刻大厅 · Relax Arcade
 
-**[进大厅 / Enter the arcade](https://bytedance.feishuapp.com/app/app_17ap2nnrx10)**　·　[直接打地鼠 / Whack-a-Mole](https://bytedance.feishuapp.com/app/app_17ap2nnrx10/whack)　·　[回林歆的主页 / Back to Linxin](../../README.md)
+**[进大厅 / Enter the arcade](https://bytedance.feishuapp.com/app/app_17ap2nnrx10)**　·　[直接打地鼠 / Whack-a-Mole](https://bytedance.feishuapp.com/app/app_17ap2nnrx10/whack)　·　[下载离线版 / Download v5](https://github.com/LINxinxinxin/LINxinxinxin/releases/download/relax-arcade-v5/relax-arcade-v5-windows-android.zip)　·　[回林歆的主页 / Back to Linxin](../../README.md)
 
 手边只有半分钟，就开一局打地鼠。想坐久一点，棋牌室有五子棋和黑白棋；不想争输赢，摸鱼书屋里还有短篇可以翻。用键盘或者触屏都行。
 
@@ -22,9 +22,11 @@ The card read **207.3k views and 449 discussions** when the screenshot was taken
 
 ## 把大厅带走 / Offline edition · v5
 
-网页版和离线版略有不同。网页可以登录参加排行榜；按随包说明，离线版不用账号，进度存在本机。换设备不会同步，清掉应用数据也会丢掉进度。**当前可直接玩网页版；离线包还没有公开下载。**
+**[下载 Windows + Android 完整包 / Download the offline ZIP](https://github.com/LINxinxinxin/LINxinxinxin/releases/download/relax-arcade-v5/relax-arcade-v5-windows-android.zip)**（339 MB） · [发布页 / Release notes](https://github.com/LINxinxinxin/LINxinxinxin/releases/tag/relax-arcade-v5)
 
-The web version has an optional leaderboard sign-in. Offline v5 keeps saves on your device without an account. Saves don’t sync or survive clearing app data. **The browser game is live; the offline download isn’t published yet.**
+一个 ZIP，两种玩法：在电脑上解压 Windows 版，或把里面的 APK 传到 Android 手机上。离线版不用账号，进度只存在本机；换设备不会同步，清掉应用数据也会丢掉进度。
+
+One download covers both platforms. Unpack the Windows build on your PC, or copy the APK to your Android phone. No account needed. Saves stay on that device and disappear if you clear the app data.
 
 | 包里有什么 / In the bundle | 怎么用 / How to open it |
 | --- | --- |
@@ -34,7 +36,8 @@ The web version has an optional leaderboard sign-in. Offline v5 keeps saves on y
 
 <details><summary>原包指纹 / Verify the original archive</summary>
 
-- 文件名 / Filename: `轻松一刻大厅-离线版-v5-双端.zip`
+- 原文件名 / Original filename: `轻松一刻大厅-离线版-v5-双端.zip`
+- 下载文件名 / Release filename: `relax-arcade-v5-windows-android.zip`
 - 大小 / Size: 355,011,888 bytes
 - SHA-256: `6d45a6585835e9dc3f5b47c15d4f7073727e1641752a40d567616afbe2c84652`
 

@@ -12,6 +12,8 @@ When a new model drops, I usually have a game in mind for it. The fun part is ge
 
 **[来一局打地鼠 / Play a 30-second round](https://bytedance.feishuapp.com/app/app_17ap2nnrx10/whack)**　·　[逛逛大厅 / Browse the arcade](https://bytedance.feishuapp.com/app/app_17ap2nnrx10)　·　[项目相册 / The scrapbook](./projects/relax-arcade/README.md)
 
+想留一份在自己的设备上？[下载 Windows + Android 离线版 v5 / Get the offline bundle](https://github.com/LINxinxinxin/LINxinxinxin/releases/download/relax-arcade-v5/relax-arcade-v5-windows-android.zip)（339 MB）。
+
 [![轻松一刻大厅历史画面：左侧是游戏入口，右侧是隐去身份的玩家留言。Relax Arcade and its original comment thread, with names removed.](./projects/relax-arcade/arcade-community.png)](./projects/relax-arcade/README.md)
 
 My favorite review? “The Go AI is too weak.” Fair enough. Someone sat down, played it, and had an opinion. That’s the bit I wanted to keep.
