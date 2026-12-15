@@ -1,5 +1,7 @@
 ![林歆的试玩间 · Linxin’s Workshop](./assets/workshop-sign.svg)
 
+**[▶ 进入试玩间 / Visit the Workshop ↗](https://linxinxinxin.github.io/)**
+
 这里放我做过的东西。想上手就直接试；好奇是怎么做的，每个作品都有自己的手记。
 
 This is where I keep the things I’ve made. Try one out, or open its notes to see how it came together.
