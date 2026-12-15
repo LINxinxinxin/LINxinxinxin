@@ -4,9 +4,9 @@
 
 ## 橱窗
 
-<!-- Three independent exhibits. The empty displays deliberately have no destination. -->
+<!-- Three independent exhibits. Use picture for non-interactive empty displays. -->
 <p align="center">
 <a href="https://linxinxinxin.github.io/#arcade"><img src="./projects/relax-arcade/glass-arcade.svg" width="31%" alt="轻松一刻大厅"></a>
-<a><img src="./projects/relax-arcade/glass-empty.svg" width="31%" alt=""></a>
-<a><img src="./projects/relax-arcade/glass-empty.svg" width="31%" alt=""></a>
+<picture><img src="./projects/relax-arcade/glass-empty.svg" width="31%" alt=""></picture>
+<picture><img src="./projects/relax-arcade/glass-empty.svg" width="31%" alt=""></picture>
 </p>
