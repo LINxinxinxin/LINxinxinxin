@@ -1,12 +1,12 @@
+## 嗨，我是林歆
+
+新模型一出，我总想找个点子试试，最好当天就能做出个能点、能玩的版本。最近在补 Python，也想弄明白：AI 帮我写的东西，为什么有时能跑、有时偏偏不行？
+
 ## 橱窗
 
-<!-- Each cell is one exhibit. Keep unused cells blank; each future exhibit gets its own link. -->
-<table>
-  <tbody>
-    <tr>
-      <td width="156" height="156" align="center" valign="middle"><a href="https://linxinxinxin.github.io/#arcade"><img src="./projects/relax-arcade/arcade-square-crop.png" width="112" height="112" alt=""><br><sub><strong>轻松一刻大厅</strong></sub></a></td>
-      <td width="156" height="156" align="center" valign="middle">&nbsp;</td>
-      <td width="156" height="156" align="center" valign="middle">&nbsp;</td>
-    </tr>
-  </tbody>
-</table>
+<!-- Three independent exhibits. The empty displays deliberately have no destination. -->
+<p align="center">
+<a href="https://linxinxinxin.github.io/#arcade"><img src="./projects/relax-arcade/glass-arcade.svg" width="31%" alt="轻松一刻大厅"></a>
+<a><img src="./projects/relax-arcade/glass-empty.svg" width="31%" alt=""></a>
+<a><img src="./projects/relax-arcade/glass-empty.svg" width="31%" alt=""></a>
+</p>
